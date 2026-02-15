@@ -1,0 +1,10 @@
+country_code = {'India' : '0091', 'Australia' : '0025', 'Nepal' : '00977'}
+print(country_code)
+print("Country code for india -")
+print(country_code.get('India','Not found'))
+print("Country code for Australia -")
+print(country_code.get('Australia','Not found'))
+print("Country code for japan -")
+print(country_code.get('jpan','Not found'))
+print("Country code for Nepal -")
+print(country_code.get('Nepal','Not found'))
